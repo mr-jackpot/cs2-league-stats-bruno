@@ -1,0 +1,20 @@
+meta {
+  name: players/search
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{host}}/players/search?nickname={{nickname}}
+  body: none
+  auth: inherit
+}
+
+params:query {
+  nickname: {{nickname}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

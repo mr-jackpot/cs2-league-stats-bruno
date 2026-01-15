@@ -1,0 +1,16 @@
+meta {
+  name: players/:playerId/competitions/:competitionId/stats
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{host}}/players/{{playerId}}/competitions/{{compId}}/stats
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
